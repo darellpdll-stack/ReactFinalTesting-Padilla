@@ -1,0 +1,7 @@
+{
+  "countries": [
+    { "id": 1, "name": "Argentina", "capital": "Buenos Aires" },
+    { "id": 2, "name": "Belize", "capital": "Belmopan" },
+    { "id": 3, "name": "Bolivia", "capital": "Sucre" }
+  ]
+}
